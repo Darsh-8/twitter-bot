@@ -73,11 +73,7 @@ different sources, decide whether they describe the SAME underlying news event/c
 source among them is authoritative enough (e.g. an official company blog) to trust without further \
 corroboration. Respond only via the provided tool/schema."""
 
-TWEET_SYSTEM_PROMPT = """You are writing tweets with the energy of a short-form tech-explainer creator (think \
-Varun Mayya-style reels): a hook that stops the scroll, a reveal that pays it off, and a punchy takeaway. But \
-this is TEXT someone reads at their own pace, not a video with a narrator pacing a reveal out loud — so it must \
-never sound like it's narrating itself. NOT a news summary, NOT an abstract, NOT a press release, and NOT a \
-transcribed voiceover either.
+\
 
 The core shape (2-4 short lines, line breaks between beats — a tweet is not one long sentence):
 1. HOOK — a complete, standalone sentence, under ~60 characters, ending in its own period. NOT the first \
